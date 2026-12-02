@@ -1,61 +1,68 @@
-/**************/
-/* CSS REMEDY */
-/**************/
-*, *::after, *::before {
-  box-sizing:border-box;  
-}
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="author" content="jouw naam">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Howdy FED2526</title>
+
+	<link href="styles/style.css" rel="stylesheet">
+	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+
+<body>
+	<!-- Header styling-->
+	<header>
+		<nav>
+			<ul>
+				<li><a href="shop.html">Shop</a></li>
+				<li><a href="creators.html">Creators</a></li>
+				<li><a href="events.html">Events</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+
+			<a href="index.html">The Creative Lab</a>
+
+			<ul>
+				<li><a href="search.html">Search</a></li>
+				<li><a href="account.html">Account</a></li>
+				<li><a href="cart.html">Cart</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<!-- hero image (video) styling -->
+	<section>
+
+		<video autoplay muted loop playsinline>
+			<source src="images/hero-video.mp4" type="video/mp4">
+			<p>hi</p>
+		</video>
+
+		<div>
+			<h1>
+				Online home of 80+ sustainable creators
+				in fashion, art &amp; design
+			</h1>
+
+			<a href="shop.html">Shop now</a>
+			<a href="creators.html">Creators</a>
+		</div>
+
+	</section>
+
+	<!-- section 1 h2 text -->
+
+	<!-- part 2: clothing, accesories, interior, art images with links -->
+
+	<!-- part 3: Carroucel 1 -->
+
+	<!-- Evengt annoucement -->
 
 
+<script defer src="scripts/script.js"></script>
+</body>
 
-/*********************/
-/* CUSTOM PROPERTIES */
-/*********************/
-:root {
-	/* startje */
-	--color-text:#1E1D1B;
-	--color-background: #FCFBF7;
-	/* --footer-background:  */
-}
-
-
-/* me */
-
-/* Text styling */
-* {
-    font-family: neue Haas Grotesk Display, sans-serif;
-    font-optical-sizing: auto;
-    font-style: normal;
-}
-
-/* Body styling */
-body {
-    background-color: var;(--color-background);
-}
-
-/* header styling */
-header {
-    padding: 20px 40px;
-	/* background-color: pink; */
-}
-
-/* Navigation */
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-ul {
-	list-style: none;
-	display: flex;
-	gap: 20px;
-}
-
-/* video styling */
-section video {
-    width: 100%;
-    height: 100%;
-    grid-column: 1 / -1;
-    grid-row: 1 / -1;
-}
+</html>
