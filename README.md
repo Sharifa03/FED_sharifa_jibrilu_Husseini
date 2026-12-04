@@ -184,7 +184,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   
 
   ### screenshots van notities
-    <img src="readme-images/fed-notities.jpg" width="375px" alt="breakdown van de hele pagina">
+   <img src="readme-images/fed-notities" width="375px" alt="notities">
 
 
 
